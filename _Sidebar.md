@@ -1,5 +1,5 @@
 SkyRoverNano2
-* [[SkyRoverNano2 소개]] 
+* [[개요|SkyRoverNano2 소개]] 
 * [[알고리즘 분석]]
 * [[개발환경]] 
 * [[설치 파일]] 
