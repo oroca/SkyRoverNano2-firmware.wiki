@@ -8,6 +8,11 @@ SkyRoverNano2
 펌웨어 업데이트
 * [[펌웨어 업데이트 방법]]
 
+펌웨어 배포
+* [[SkyRoverNano 펌웨어]]
+* [[PC Client]]
+
+
 
 
 
