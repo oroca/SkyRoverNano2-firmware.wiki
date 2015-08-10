@@ -1,4 +1,5 @@
 SkyRoverNano2
+* [[History|History]] 
 * [[개요|SkyRoverNano2 소개]] 
 * [[개발환경]] 
 * [[설치 파일]] 
