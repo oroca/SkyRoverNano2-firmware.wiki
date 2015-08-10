@@ -2,8 +2,11 @@ SkyRoverNano2
 * [[SkyRoverNano2 소개]] 
 * [[알고리즘 분석]]
 
-***
-
 펌웨어 개발
 * [[OpenOCD]] 
+
+펌웨어 업데이트 방법
+
+
+
 
