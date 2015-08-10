@@ -2,4 +2,5 @@
 * [[2014.12.14.] SmartRover Hexa V2.0 시험판 1차 버전입니다.](http://cafe.naver.com/openrt/7754)
 * [[2015.02.25.] SKY-ROVER nano V2.0 기체 3D 모델링](http://cafe.naver.com/openrt/8671)
 * [[2015.02.28.] SKY-ROVER nano Rev2.0 아트웍용 DXF 도면](http://cafe.naver.com/openrt/8714)
-
+* [[2015.02.28.] 노르딕 nRF51822 통신칩 사용에 대한 의견](http://cafe.naver.com/openrt/8715)
+* [[2015.03.01.] SmartRover hexa Ver 2.0 보드 nRF51822 버젼](http://cafe.naver.com/openrt/8723)
