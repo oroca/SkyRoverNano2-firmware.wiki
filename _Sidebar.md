@@ -1,6 +1,5 @@
 SkyRoverNano2
 * [[개요|SkyRoverNano2 소개]] 
-* [[알고리즘 분석]]
 * [[개발환경]] 
 * [[설치 파일]] 
 * [[펌웨어 업데이트 방법]]
@@ -9,6 +8,8 @@ SkyRoverNano2
 * [[SkyRoverNano 펌웨어]]
 * [[PC Client]]
 
+코드 분석
+* [[알고리즘 분석]]
 
 
 
